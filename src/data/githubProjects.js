@@ -299,6 +299,18 @@ export const allGithubProjects = [
         pagesHref: 'https://minsecrus.github.io/Mainly.C/',
         group: '前端随笔',
     },
+    {
+        id: 'spin-high',
+        name: 'SpinHigh',
+        pagesHref: 'https://minsecrus.github.io/SpinHigh/',
+        group: '前端随笔',
+    },
+    {
+        id: 'campus-survivors',
+        name: 'CampusSurvivors',
+        pagesHref: 'https://gentorial.github.io/CampusSurvivors/',
+        group: '前端随笔',
+    },
 ]
 
 export const featuredGithubProjects = allGithubProjects
