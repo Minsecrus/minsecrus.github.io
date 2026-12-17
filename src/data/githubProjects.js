@@ -142,6 +142,18 @@ export const allGithubProjects = [
         group: '教程和分享',
     },
     {
+        id: 'super-math',
+        name: '超级数学',
+        pagesHref: 'https://minsecrus.github.io/super-math/',
+        group: '教程和分享',
+    },
+    {
+        id: 'proust',
+        name: '追忆似水年华',
+        pagesHref: 'https://minsecrus.github.io/proust/',
+        group: '教程和分享',
+    },
+    {
         id: 'history-axis',
         name: 'HistoryAxis',
         pagesHref: 'https://minsecrus.github.io/HistoryAxis/',
@@ -309,6 +321,18 @@ export const allGithubProjects = [
         id: 'campus-survivors',
         name: 'CampusSurvivors',
         pagesHref: 'https://gentorial.github.io/CampusSurvivors/',
+        group: '前端随笔',
+    },
+    {
+        id: 'mol-game',
+        name: 'MolGame',
+        pagesHref: 'https://gentorial.github.io/mol-game/',
+        group: '前端随笔',
+    },
+    {
+        id: 'mol-game-2d',
+        name: 'MolGame 2D',
+        pagesHref: 'https://minsecrus.github.io/mol-game-2d/',
         group: '前端随笔',
     },
 ]
