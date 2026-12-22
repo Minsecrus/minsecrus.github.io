@@ -154,6 +154,12 @@ export const allGithubProjects = [
         group: '教程和分享',
     },
     {
+        id: 'gpt-2013',
+        name: 'GPT-2013',
+        pagesHref: 'https://minsecrus.github.io/GPT-2013/',
+        group: '教程和分享',
+    },
+    {
         id: 'history-axis',
         name: 'HistoryAxis',
         pagesHref: 'https://minsecrus.github.io/HistoryAxis/',
