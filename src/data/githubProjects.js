@@ -341,6 +341,12 @@ export const allGithubProjects = [
         pagesHref: 'https://minsecrus.github.io/mol-game-2d/',
         group: '前端随笔',
     },
+    {
+        id: 'nwst',
+        name: 'NWST',
+        pagesHref: 'https://minsecrus.github.io/NWST/',
+        group: '前端随笔',
+    },
 ]
 
 export const featuredGithubProjects = allGithubProjects
