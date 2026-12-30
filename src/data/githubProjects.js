@@ -372,6 +372,12 @@ export const allGithubProjects = [
         pagesHref: 'https://minsecrus.github.io/CodeChronicles/',
         group: '前端随笔',
     },
+    {
+        id: 'the-road-to-reality',
+        name: '现实之路',
+        pagesHref: 'https://minsecrus.github.io/the-road-to-reality/',
+        group: '前端随笔',
+    },
 ]
 
 export const featuredGithubProjects = allGithubProjects
