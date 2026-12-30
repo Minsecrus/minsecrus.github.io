@@ -338,7 +338,7 @@ export const allGithubProjects = [
     },
     {
         id: 'campus-survivors',
-        name: 'CampusSurvivors',
+        name: '妮可幸存者',
         pagesHref: 'https://gentorial.github.io/CampusSurvivors/',
         group: '前端随笔',
     },
@@ -364,6 +364,12 @@ export const allGithubProjects = [
         id: 'ice-and-firelily',
         name: '冰与火莉莉',
         pagesHref: 'https://www.bilibili.com/toy/IceAndFirelily/index.html',
+        group: '前端随笔',
+    },
+    {
+        id: 'code-chronicles',
+        name: '代码战纪',
+        pagesHref: 'https://minsecrus.github.io/CodeChronicles/',
         group: '前端随笔',
     },
 ]
