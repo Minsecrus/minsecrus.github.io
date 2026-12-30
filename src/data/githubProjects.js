@@ -166,6 +166,13 @@ export const allGithubProjects = [
         group: '教程和分享',
     },
     {
+        id: 'ustc-course',
+        name: '中科大试题',
+        repoHref: 'https://github.com/Minsecrus/ustc-course',
+        pagesHref: 'https://github.com/Minsecrus/ustc-course',
+        group: '教程和分享',
+    },
+    {
         id: 'history-axis',
         name: 'HistoryAxis',
         pagesHref: 'https://minsecrus.github.io/HistoryAxis/',
