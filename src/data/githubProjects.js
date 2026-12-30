@@ -107,7 +107,7 @@ export const allGithubProjects = [
         id: 'drifter-poetry',
         name: 'DrifterPoetry',
         pagesHref: 'https://minsecrus.github.io/DrifterPoetry/',
-        group: '教程和分享',
+        group: '奇思妙想',
     },
     {
         id: 'horizon-graph',
@@ -139,7 +139,7 @@ export const allGithubProjects = [
         id: '468480',
         name: '468480',
         pagesHref: 'https://minsecrus.github.io/468480/',
-        group: '教程和分享',
+        group: '奇思妙想',
     },
     {
         id: 'super-math',
@@ -157,7 +157,7 @@ export const allGithubProjects = [
         id: 'gpt-2013',
         name: 'GPT-2013',
         pagesHref: 'https://minsecrus.github.io/GPT-2013/',
-        group: '教程和分享',
+        group: '奇思妙想',
     },
     {
         id: 'analysis-learning',
@@ -376,7 +376,7 @@ export const allGithubProjects = [
         id: 'the-road-to-reality',
         name: '现实之路',
         pagesHref: 'https://minsecrus.github.io/the-road-to-reality/',
-        group: '前端随笔',
+        group: '奇思妙想',
     },
 ]
 
@@ -389,7 +389,7 @@ export const featuredGithubProjects = allGithubProjects
         href: repoHref ?? pagesHref,
     }))
 
-export const githubPageProjectGroups = ['教程和分享', '前端随笔'].map((title) => ({
+export const githubPageProjectGroups = ['奇思妙想', '教程和分享', '前端随笔'].map((title) => ({
     title,
     items: allGithubProjects
         .filter((project) => project.group === title && (project.pagesHref || project.repoHref))
