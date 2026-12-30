@@ -347,6 +347,12 @@ export const allGithubProjects = [
         pagesHref: 'https://minsecrus.github.io/NWST/',
         group: '前端随笔',
     },
+    {
+        id: 'ice-and-firelily',
+        name: '冰与火莉莉',
+        pagesHref: 'https://www.bilibili.com/toy/IceAndFirelily/index.html',
+        group: '前端随笔',
+    },
 ]
 
 export const featuredGithubProjects = allGithubProjects
