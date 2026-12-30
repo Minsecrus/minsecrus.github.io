@@ -160,6 +160,12 @@ export const allGithubProjects = [
         group: '教程和分享',
     },
     {
+        id: 'analysis-learning',
+        name: '数学分析教程',
+        pagesHref: 'https://minsecrus.github.io/analysis-learning/',
+        group: '教程和分享',
+    },
+    {
         id: 'history-axis',
         name: 'HistoryAxis',
         pagesHref: 'https://minsecrus.github.io/HistoryAxis/',
